@@ -2,7 +2,7 @@
   {
     "modid": "hfdioptimize",
     "name": "hfd iOptimize",
-    "description": "A lightweight client-side performance helper and frame-time overlay for Minecraft 1.7.10.",
+    "description": "Client-side performance helpers, entity frustum culling, particle limiting and in-game settings for Minecraft 1.7.10.",
     "version": "${version}",
     "mcversion": "1.7.10",
     "authorList": ["hfd"],
