@@ -16,7 +16,7 @@ jobs:
           java-version: '8'
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '2.14.1'
+          gradle-version: '4.4.1'
       - name: Build Forge 1.7.10 mod
         run: gradle build --no-daemon
       - uses: actions/upload-artifact@v4
