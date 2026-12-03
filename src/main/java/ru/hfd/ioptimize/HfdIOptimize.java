@@ -20,7 +20,7 @@ import cpw.mods.fml.relauncher.Side;
 import cpw.mods.fml.relauncher.SideOnly;
 
 @Mod(modid = HfdIOptimize.MODID, name = HfdIOptimize.NAME, version = HfdIOptimize.VERSION,
-     acceptedMinecraftVersions = "[1.7.10]", clientSideOnly = true)
+     acceptedMinecraftVersions = "[1.7.10]")
 @SideOnly(Side.CLIENT)
 public class HfdIOptimize {
     public static final String MODID = "hfdioptimize";
@@ -122,7 +122,8 @@ public class HfdIOptimize {
 
         double averageMs = getAverageFrameMs();
         double currentMs = getLatestFrameMs();
-        String line = "hfd iOptimize  |  " + mc.getDebugFPS() + " FPS";
+        int fps = currentMs > 0.0D ? (int) Math.round(1000.0D / currentMs) : 0;
+        String line = "hfd iOptimize  |  " + fps + " FPS";
         mc.fontRenderer.drawStringWithShadow(line, x + 5, y + 4, 0xFFFFFF);
         mc.fontRenderer.drawStringWithShadow(String.format("Frame: %.2f ms  Avg: %.2f ms", currentMs, averageMs),
                 x + 5, y + 15, 0xDDDDDD);
